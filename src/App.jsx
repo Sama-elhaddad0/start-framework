@@ -6,10 +6,11 @@ import Contact from './pages/Contact.jsx';
 import Navbar from './component/Navbar.jsx';
 import Footer from './component/Footer';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createHashRouter } from 'react-router-dom';
 import Layout from './pages/Layout.jsx';
 
 function App() {
-  const router=createBrowserRouter([
+  const router=createHashRouter([
     {path:'/',element:<Layout/>,children:[
     {index:true,element:<Home/>},
     {path:'about',element:<About/>},
